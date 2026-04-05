@@ -1,9 +1,3 @@
-
----
-
-# 🚫 `.gitignore`
-
-```gitignore
 # Python cache
 __pycache__/
 *.pyc
@@ -30,8 +24,8 @@ ENV/
 # VS Code settings
 .vscode/
 
-# Dataset (optional - include if large)
-# creditcard.csv
+# Dataset (ignore large files)
+creditcard.csv
 
 # Temporary files
 *.tmp
